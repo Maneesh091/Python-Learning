@@ -1,0 +1,8 @@
+Mode	Meaning	          Work
+"r"  	Read	        File se data read karna
+"w" 	Write	        File mein data likhna
+"a"	    Append     	    Existing data ke end mein add karna
+"x"	    Create    	    New file create karna
+"r+"    Read + Write	Read aur write dono
+
+I am learning Python.
