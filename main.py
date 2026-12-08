@@ -39,4 +39,8 @@ marks = int(input("Enter your marks: "))
 print("Student:", name)
 print("Marks:", marks)
 print(type(name))
-print(type(marks))
+print(type(marks)) 
+
+# you cn use af string to take value of a assigned variable
+name= "maneesh singh"
+print(f"name is {name}")
