@@ -49,4 +49,7 @@ for i in l2:
 #     if(i==65)
 #      break
  
-      
+for i in range (50):
+   if(i%3==0):
+    continue # SKips those iteration when condition is true 
+print(i)
